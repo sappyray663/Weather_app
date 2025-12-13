@@ -14,6 +14,8 @@ A web application that displays real time weather information for any city using
 - JavaScript
 - Weather API
 
+🔗 Live Demo: https://weather-aajkal.netlify.app
+
 ## What I Learned
 - Fetch API and async JavaScript
 - Working with third party APIs
